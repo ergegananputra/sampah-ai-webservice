@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket Test Client</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .connection-status {
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+        .connected {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .disconnected {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .messages {
+            height: 300px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-bottom: 20px;
+            background-color: #f9f9f9;
+        }
+        .message {
+            margin-bottom: 10px;
+            padding: 8px;
+            border-radius: 5px;
+            border-left: 4px solid #007bff;
+        }
+        .message.error {
+            border-left-color: #dc3545;
+            background-color: #f8d7da;
+        }
+        .message.success {
+            border-left-color: #28a745;
+            background-color: #d1ecf1;
+        }
+        .controls {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        button:hover {
+            opacity: 0.8;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            color: white;
+        }
+        .btn-success {
+            background-color: #28a745;
+            color: white;
+        }
+        .btn-warning {
+            background-color: #ffc107;
+            color: #212529;
+        }
+        .btn-danger {
+            background-color: #dc3545;
+            color: white;
+        }
+        input[type="text"], input[type="number"], select {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+        .input-group {
+            display: flex;
+            margin-bottom: 10px;
+        }
+        .message-info {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        .message-content {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>WebSocket Test Client</h1>
+        <div id="connectionStatus" class="connection-status disconnected">
+            Disconnected
+        </div>
+        
+        <div class="controls">
+            <button id="connectBtn" class="btn-primary" onclick="connect()">Connect</button>
+            <button id="disconnectBtn" class="btn-danger" onclick="disconnect()" disabled>Disconnect</button>
+            <button class="btn-success" onclick="sendCommand('status')">Get Status</button>
+            <button class="btn-success" onclick="sendCommand('broadcast_organik')">Broadcast Organik</button>
+            <button class="btn-warning" onclick="sendCommand('broadcast_anorganik')">Broadcast Anorganik</button>
+            <button class="btn-danger" onclick="sendCommand('error_test')">Test Error</button>
+        </div>
+        
+        <div class="input-group">
+            <input type="text" id="messageInput" placeholder="Enter message to send..." onkeypress="handleKeyPress(event)">
+            <button class="btn-primary" onclick="sendMessage()">Send Message</button>
+        </div>
+        
+        <div class="input-group">
+            <input type="text" id="broadcastInput" placeholder="Enter broadcast message...">
+            <button class="btn-success" onclick="sendBroadcast()">Broadcast</button>
+        </div>
+        
+        <div class="input-group">
+            <select id="wasteTypeSelect">
+                <option value="true">Organik</option>
+                <option value="false">Anorganik</option>
+            </select>
+            <input type="number" id="confidenceInput" placeholder="Confidence (0-1)" step="0.01" min="0" max="1">
+            <button class="btn-primary" onclick="sendDetection()">Send Detection</button>
+        </div>
+        
+        <div id="messages" class="messages">
+            <div class="message">Welcome! Click connect to start WebSocket connection.</div>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <button class="btn-warning" onclick="clearMessages()">Clear Messages</button>
+        </div>
+    </div>
+
+    <script>
+        let socket = null;
+        const messagesDiv = document.getElementById('messages');
+        const statusDiv = document.getElementById('connectionStatus');
+        const connectBtn = document.getElementById('connectBtn');
+        const disconnectBtn = document.getElementById('disconnectBtn');
+        
+        function connect() {
+            if (socket && socket.readyState === WebSocket.OPEN) {
+                addMessage('Already connected', 'warning');
+                return;
+            }
+            
+            // Adjust the URL based on your server configuration
+            const wsUrl = 'ws://localhost:8080/v1/websocket';
+            socket = new WebSocket(wsUrl);
+            
+            socket.onopen = function(event) {
+                addMessage('Connected to WebSocket server', 'success');
+                updateConnectionStatus(true);
+            };
+            
+            socket.onmessage = function(event) {
+                try {
+                    const data = JSON.parse(event.data);
+                    const messageClass = data.isError === 1 ? 'error' : 'success';
+                    const statusText = getStatusText(data.data);
+                    const errorText = data.isError === 1 ? ' (ERROR)' : '';
+                    
+                    addMessage(
+                        `Data: ${data.data} (${statusText})${errorText} - ${data.message}`,
+                        messageClass,
+                        data
+                    );
+                } catch (e) {
+                    addMessage('Received: ' + event.data, 'info');
+                }
+            };
+            
+            socket.onclose = function(event) {
+                addMessage('WebSocket connection closed', 'warning');
+                updateConnectionStatus(false);
+            };
+            
+            socket.onerror = function(error) {
+                addMessage('WebSocket error: ' + error, 'error');
+                updateConnectionStatus(false);
+            };
+        }
+        
+        function disconnect() {
+            if (socket) {
+                socket.close();
+                socket = null;
+            }
+        }
+        
+        function sendMessage() {
+            const input = document.getElementById('messageInput');
+            const message = input.value.trim();
+            if (message && socket && socket.readyState === WebSocket.OPEN) {
+                socket.send(message);
+                addMessage('Sent: ' + message, 'info');
+                input.value = '';
+            } else {
+                addMessage('Cannot send message - not connected or empty message', 'error');
+            }
+        }
+        
+        function sendCommand(command) {
+            if (socket && socket.readyState === WebSocket.OPEN) {
+                const commandObj = { command: command };
+                socket.send(JSON.stringify(commandObj));
+                addMessage('Sent command: ' + command, 'info');
+            } else {
+                addMessage('Cannot send command - not connected', 'error');
+            }
+        }
+        
+        function sendBroadcast() {
+            const input = document.getElementById('broadcastInput');
+            const message = input.value.trim();
+            if (message && socket && socket.readyState === WebSocket.OPEN) {
+                const commandObj = { 
+                    command: 'broadcast',
+                    message: message
+                };
+                socket.send(JSON.stringify(commandObj));
+                addMessage('Sent broadcast: ' + message, 'info');
+                input.value = '';
+            } else {
+                addMessage('Cannot send broadcast - not connected or empty message', 'error');
+            }
+        }
+        
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+        
+        function addMessage(message, type = 'info', data = null) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'message ' + type;
+            
+            const timestamp = new Date().toLocaleTimeString();
+            let content = `<div class="message-info">[${timestamp}]</div>`;
+            content += `<div class="message-content">${message}</div>`;
+            
+            if (data) {
+                content += `<div class="message-info">Raw data: ${JSON.stringify(data)}</div>`;
+            }
+            
+            messageDiv.innerHTML = content;
+            messagesDiv.appendChild(messageDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+        
+        function updateConnectionStatus(connected) {
+            if (connected) {
+                statusDiv.textContent = 'Connected';
+                statusDiv.className = 'connection-status connected';
+                connectBtn.disabled = true;
+                disconnectBtn.disabled = false;
+            } else {
+                statusDiv.textContent = 'Disconnected';
+                statusDiv.className = 'connection-status disconnected';
+                connectBtn.disabled = false;
+                disconnectBtn.disabled = true;
+            }
+        }
+        
+        function sendDetection() {
+            const isOrganik = document.getElementById('wasteTypeSelect').value === 'true';
+            const confidenceInput = document.getElementById('confidenceInput');
+            const confidence = confidenceInput.value ? parseFloat(confidenceInput.value) : null;
+            
+            if (socket && socket.readyState === WebSocket.OPEN) {
+                const commandObj = { 
+                    command: 'detect',
+                    is_organik: isOrganik,
+                    confidence: confidence
+                };
+                socket.send(JSON.stringify(commandObj));
+                addMessage(`Sent detection: ${isOrganik ? 'Organik' : 'Anorganik'}${confidence ? ` (${confidence})` : ''}`, 'info');
+                confidenceInput.value = '';
+            } else {
+                addMessage('Cannot send detection - not connected', 'error');
+            }
+        }
+        
+        function getStatusText(dataCode) {
+            switch(dataCode) {
+                case 0: return 'Neutral';
+                case 1: return 'Organik';
+                case 2: return 'Anorganik';
+                default: return 'Unknown';
+            }
+        }
+        
+        function clearMessages() {
+            messagesDiv.innerHTML = '';
+        }
+    </script>
+</body>
+</html>

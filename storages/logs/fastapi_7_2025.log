@@ -1,0 +1,494 @@
+2025-07-22 08:35:14,832 - app.api - ERROR - WebSocket error: data must be 0 (organik) or 1 (anorganik)
+2025-07-22 08:50:32,711 - uvicorn.error - INFO - Started server process [51389]
+2025-07-22 08:50:32,711 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 08:50:32,712 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 08:50:32,714 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 08:52:05,268 - uvicorn.error - INFO - 172.21.208.1:61066 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 08:52:05,270 - uvicorn.error - INFO - connection open
+2025-07-22 08:55:16,462 - uvicorn.error - INFO - connection closed
+2025-07-22 09:00:53,286 - uvicorn.error - INFO - Shutting down
+2025-07-22 09:00:53,392 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 09:00:53,394 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 09:00:53,395 - uvicorn.error - INFO - Finished server process [51389]
+2025-07-22 10:20:50,940 - uvicorn.error - INFO - Started server process [3330]
+2025-07-22 10:20:50,941 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:20:50,942 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:20:50,946 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 10:25:06,268 - uvicorn.error - INFO - Shutting down
+2025-07-22 10:25:06,370 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:25:06,371 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:25:06,371 - uvicorn.error - INFO - Finished server process [3330]
+2025-07-22 10:25:51,650 - uvicorn.error - INFO - Started server process [4596]
+2025-07-22 10:25:51,651 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:25:51,652 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:25:51,654 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 10:26:05,752 - uvicorn.error - INFO - 172.21.208.1:63974 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 10:26:05,754 - uvicorn.error - INFO - connection open
+2025-07-22 10:29:24,301 - uvicorn.error - INFO - Shutting down
+2025-07-22 10:29:24,304 - uvicorn.error - INFO - connection closed
+2025-07-22 10:29:24,403 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:29:24,404 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:29:24,404 - uvicorn.error - INFO - Finished server process [4596]
+2025-07-22 10:32:38,556 - app.websocket_manager - ERROR - Error sending personal message: 
+2025-07-22 10:32:41,557 - app.websocket_manager - ERROR - Error sending personal message: Cannot call "send" once a close message has been sent.
+2025-07-22 10:35:36,473 - uvicorn.error - INFO - Started server process [7042]
+2025-07-22 10:35:36,473 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:35:36,474 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:35:36,476 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 10:36:09,119 - uvicorn.error - INFO - Shutting down
+2025-07-22 10:36:09,221 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:36:09,222 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:36:09,223 - uvicorn.error - INFO - Finished server process [7042]
+2025-07-22 10:36:13,132 - uvicorn.error - INFO - Started server process [7254]
+2025-07-22 10:36:13,133 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:36:13,134 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:36:13,135 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 10:36:49,860 - uvicorn.error - INFO - Started server process [7467]
+2025-07-22 10:36:49,861 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:36:49,862 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:36:49,864 - uvicorn.error - ERROR - [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+2025-07-22 10:36:49,865 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:36:49,866 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:39:46,217 - uvicorn.error - INFO - Started server process [8367]
+2025-07-22 10:39:46,217 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:39:46,218 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:39:46,219 - uvicorn.error - ERROR - [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+2025-07-22 10:39:46,220 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:39:46,220 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:44:16,568 - uvicorn.error - INFO - Started server process [9429]
+2025-07-22 10:44:16,569 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:44:16,570 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:44:16,571 - uvicorn.error - ERROR - [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+2025-07-22 10:44:16,572 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:44:16,572 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:44:40,425 - uvicorn.error - INFO - Will watch for changes in these directories: ['/home/ergeg/projects/kkn/sampah-ai']
+2025-07-22 10:44:40,426 - uvicorn.error - ERROR - [Errno 98] Address already in use
+2025-07-22 10:45:01,819 - uvicorn.error - INFO - Started server process [9692]
+2025-07-22 10:45:01,820 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:45:01,820 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:45:01,822 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+2025-07-22 10:45:49,111 - uvicorn.error - INFO - 127.0.0.1:38680 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 10:45:49,113 - uvicorn.error - INFO - connection open
+2025-07-22 10:47:19,147 - uvicorn.error - INFO - Shutting down
+2025-07-22 10:47:19,149 - uvicorn.error - INFO - connection closed
+2025-07-22 10:47:19,249 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:47:19,250 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:47:19,250 - uvicorn.error - INFO - Finished server process [9692]
+2025-07-22 10:47:22,432 - uvicorn.error - INFO - Started server process [10195]
+2025-07-22 10:47:22,433 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:47:22,434 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:47:22,436 - uvicorn.error - ERROR - [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+2025-07-22 10:47:22,436 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:47:22,437 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:48:15,901 - uvicorn.error - INFO - Started server process [10508]
+2025-07-22 10:48:15,902 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:48:15,903 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:48:15,904 - uvicorn.error - ERROR - [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+2025-07-22 10:48:15,904 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:48:15,905 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:49:58,063 - uvicorn.error - INFO - Started server process [13422]
+2025-07-22 10:49:58,064 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:49:58,064 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:49:58,066 - uvicorn.error - ERROR - [Errno 98] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+2025-07-22 10:49:58,067 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:49:58,068 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:50:54,378 - uvicorn.error - INFO - Started server process [14093]
+2025-07-22 10:50:54,379 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:50:54,380 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:50:54,381 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 10:51:28,227 - uvicorn.error - INFO - Shutting down
+2025-07-22 10:51:28,329 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:51:28,330 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:51:28,331 - uvicorn.error - INFO - Finished server process [14093]
+2025-07-22 10:51:29,877 - uvicorn.error - INFO - Started server process [14402]
+2025-07-22 10:51:29,878 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:51:29,878 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:51:29,880 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 10:51:41,636 - uvicorn.error - INFO - Shutting down
+2025-07-22 10:51:41,737 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 10:51:41,738 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 10:51:41,738 - uvicorn.error - INFO - Finished server process [14402]
+2025-07-22 10:52:08,975 - uvicorn.error - INFO - Started server process [14723]
+2025-07-22 10:52:08,976 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 10:52:08,977 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 10:52:08,978 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 10:52:18,897 - uvicorn.error - INFO - 172.21.208.1:50704 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 10:52:18,899 - uvicorn.error - INFO - connection open
+2025-07-22 10:53:13,038 - uvicorn.error - INFO - 172.21.208.1:50819 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 10:53:13,040 - uvicorn.error - INFO - connection open
+2025-07-22 11:09:40,983 - uvicorn.error - INFO - connection closed
+2025-07-22 11:09:45,266 - uvicorn.error - INFO - 172.21.208.1:52700 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:09:45,269 - uvicorn.error - INFO - connection open
+2025-07-22 11:13:07,633 - uvicorn.error - INFO - 172.21.208.1:53102 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:13:07,635 - uvicorn.error - INFO - connection open
+2025-07-22 11:13:52,268 - uvicorn.error - INFO - 172.21.208.1:53186 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:13:52,270 - uvicorn.error - INFO - connection open
+2025-07-22 11:13:57,638 - uvicorn.error - INFO - connection closed
+2025-07-22 11:14:42,274 - uvicorn.error - INFO - connection closed
+2025-07-22 11:15:13,850 - uvicorn.error - INFO - 172.21.208.1:53431 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:15:13,852 - uvicorn.error - INFO - connection open
+2025-07-22 11:15:39,020 - uvicorn.error - INFO - connection closed
+2025-07-22 11:15:50,849 - uvicorn.error - INFO - 172.21.208.1:53489 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:15:50,850 - uvicorn.error - INFO - connection open
+2025-07-22 11:16:31,195 - uvicorn.error - INFO - connection closed
+2025-07-22 11:17:03,132 - uvicorn.error - INFO - 172.21.208.1:53595 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:17:03,134 - uvicorn.error - INFO - connection open
+2025-07-22 11:17:43,379 - uvicorn.error - INFO - connection closed
+2025-07-22 11:18:15,411 - uvicorn.error - INFO - 172.21.208.1:53715 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:18:15,412 - uvicorn.error - INFO - connection open
+2025-07-22 11:18:55,663 - uvicorn.error - INFO - connection closed
+2025-07-22 11:20:08,281 - uvicorn.error - INFO - 172.21.208.1:53925 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:20:08,282 - uvicorn.error - INFO - connection open
+2025-07-22 11:20:58,284 - uvicorn.error - INFO - connection closed
+2025-07-22 11:21:54,038 - uvicorn.error - INFO - 172.21.208.1:54087 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:21:54,039 - uvicorn.error - INFO - connection open
+2025-07-22 11:22:44,043 - uvicorn.error - INFO - connection closed
+2025-07-22 11:23:39,667 - uvicorn.error - INFO - 172.21.208.1:54243 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:23:39,668 - uvicorn.error - INFO - connection open
+2025-07-22 11:24:29,671 - uvicorn.error - INFO - connection closed
+2025-07-22 11:24:38,869 - uvicorn.error - INFO - Shutting down
+2025-07-22 11:24:38,870 - uvicorn.error - INFO - connection closed
+2025-07-22 11:24:38,871 - uvicorn.error - INFO - connection closed
+2025-07-22 11:24:38,971 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 11:24:38,972 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 11:24:38,972 - uvicorn.error - INFO - Finished server process [14723]
+2025-07-22 11:25:08,767 - uvicorn.error - INFO - Started server process [23538]
+2025-07-22 11:25:08,768 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 11:25:08,768 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 11:25:08,772 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 11:25:12,352 - uvicorn.error - INFO - 172.21.208.1:54402 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:25:12,354 - app.api - ERROR - WebSocket error: isError must be 1 or 2
+2025-07-22 11:25:12,354 - uvicorn.error - INFO - connection open
+2025-07-22 11:25:16,755 - uvicorn.error - INFO - 172.21.208.1:54410 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:25:16,756 - app.api - ERROR - WebSocket error: isError must be 1 or 2
+2025-07-22 11:25:16,756 - uvicorn.error - INFO - connection open
+2025-07-22 11:25:25,392 - uvicorn.error - INFO - 172.21.208.1:54426 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:25:25,394 - app.api - ERROR - WebSocket error: isError must be 1 or 2
+2025-07-22 11:25:25,394 - uvicorn.error - INFO - connection open
+2025-07-22 11:28:40,667 - uvicorn.error - INFO - Shutting down
+2025-07-22 11:28:40,669 - uvicorn.error - INFO - connection closed
+2025-07-22 11:28:40,671 - uvicorn.error - INFO - connection closed
+2025-07-22 11:28:40,671 - uvicorn.error - INFO - connection closed
+2025-07-22 11:28:40,769 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 11:28:40,770 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 11:28:40,771 - uvicorn.error - INFO - Finished server process [23538]
+2025-07-22 11:35:19,915 - uvicorn.error - INFO - Started server process [26620]
+2025-07-22 11:35:19,917 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 11:35:19,917 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 11:35:19,919 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 11:35:22,188 - uvicorn.error - INFO - 172.21.208.1:55434 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:35:22,190 - uvicorn.error - INFO - connection open
+2025-07-22 11:35:25,392 - uvicorn.error - INFO - 172.21.208.1:55445 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:35:25,394 - uvicorn.error - INFO - connection open
+2025-07-22 11:36:12,194 - uvicorn.error - INFO - connection closed
+2025-07-22 11:37:01,399 - uvicorn.error - INFO - 172.21.208.1:55592 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:37:01,401 - uvicorn.error - INFO - connection open
+2025-07-22 11:37:37,556 - uvicorn.error - INFO - 172.21.208.1:55650 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:37:37,558 - uvicorn.error - INFO - connection open
+2025-07-22 11:38:27,560 - app.websocket_manager - ERROR - Error broadcasting message: 
+2025-07-22 11:38:27,560 - uvicorn.error - INFO - connection closed
+2025-07-22 11:40:38,730 - uvicorn.error - INFO - 172.21.208.1:55931 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:40:38,731 - uvicorn.error - INFO - connection open
+2025-07-22 11:41:19,883 - uvicorn.error - INFO - connection closed
+2025-07-22 11:41:24,890 - uvicorn.error - INFO - 172.21.208.1:56013 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:41:24,891 - uvicorn.error - INFO - connection open
+2025-07-22 11:42:06,110 - uvicorn.error - INFO - connection closed
+2025-07-22 11:42:11,121 - uvicorn.error - INFO - 172.21.208.1:56086 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:42:11,123 - uvicorn.error - INFO - connection open
+2025-07-22 11:42:52,292 - uvicorn.error - INFO - connection closed
+2025-07-22 11:42:57,309 - uvicorn.error - INFO - 172.21.208.1:56168 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:42:57,310 - uvicorn.error - INFO - connection open
+2025-07-22 11:43:38,283 - uvicorn.error - INFO - connection closed
+2025-07-22 11:43:43,289 - uvicorn.error - INFO - 172.21.208.1:56242 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:43:43,290 - uvicorn.error - INFO - connection open
+2025-07-22 11:43:50,998 - uvicorn.error - INFO - connection closed
+2025-07-22 11:43:52,292 - app.websocket_manager - ERROR - Error sending personal message: 
+2025-07-22 11:43:54,604 - uvicorn.error - INFO - 172.21.208.1:56260 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:43:54,605 - uvicorn.error - INFO - connection open
+2025-07-22 11:43:55,292 - app.websocket_manager - ERROR - Error sending personal message: Cannot call "send" once a close message has been sent.
+2025-07-22 11:43:58,293 - app.websocket_manager - ERROR - Error sending personal message: Cannot call "send" once a close message has been sent.
+2025-07-22 11:44:01,294 - app.websocket_manager - ERROR - Error sending personal message: Cannot call "send" once a close message has been sent.
+2025-07-22 11:44:01,294 - app.api - ERROR - WebSocket error: WebSocket is not connected. Need to call "accept" first.
+2025-07-22 11:44:01,294 - app.websocket_manager - ERROR - Error sending personal message: Cannot call "send" once a close message has been sent.
+2025-07-22 11:44:36,025 - uvicorn.error - INFO - connection closed
+2025-07-22 11:44:41,033 - uvicorn.error - INFO - 172.21.208.1:56329 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:44:41,035 - uvicorn.error - INFO - connection open
+2025-07-22 11:45:22,358 - uvicorn.error - INFO - connection closed
+2025-07-22 11:45:27,366 - uvicorn.error - INFO - 172.21.208.1:56398 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:45:27,368 - uvicorn.error - INFO - connection open
+2025-07-22 11:46:08,403 - uvicorn.error - INFO - connection closed
+2025-07-22 11:46:13,412 - uvicorn.error - INFO - 172.21.208.1:56476 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:46:13,415 - uvicorn.error - INFO - connection open
+2025-07-22 11:46:54,180 - uvicorn.error - INFO - connection closed
+2025-07-22 11:46:59,192 - uvicorn.error - INFO - 172.21.208.1:56541 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:46:59,194 - uvicorn.error - INFO - connection open
+2025-07-22 11:47:40,302 - uvicorn.error - INFO - connection closed
+2025-07-22 11:47:45,316 - uvicorn.error - INFO - 172.21.208.1:56605 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:47:45,318 - uvicorn.error - INFO - connection open
+2025-07-22 11:48:26,332 - uvicorn.error - INFO - connection closed
+2025-07-22 11:48:31,343 - uvicorn.error - INFO - 172.21.208.1:56686 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:48:31,345 - uvicorn.error - INFO - connection open
+2025-07-22 11:49:12,264 - uvicorn.error - INFO - connection closed
+2025-07-22 11:49:17,282 - uvicorn.error - INFO - 172.21.208.1:56765 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:49:17,283 - uvicorn.error - INFO - connection open
+2025-07-22 11:49:58,241 - uvicorn.error - INFO - connection closed
+2025-07-22 11:50:03,253 - uvicorn.error - INFO - 172.21.208.1:56841 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:50:03,254 - uvicorn.error - INFO - connection open
+2025-07-22 11:50:44,129 - uvicorn.error - INFO - connection closed
+2025-07-22 11:50:49,135 - uvicorn.error - INFO - 172.21.208.1:56914 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:50:49,136 - uvicorn.error - INFO - connection open
+2025-07-22 11:51:14,295 - uvicorn.error - INFO - connection closed
+2025-07-22 11:51:16,286 - uvicorn.error - INFO - 172.21.208.1:56960 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:51:16,287 - uvicorn.error - INFO - connection open
+2025-07-22 11:52:06,290 - uvicorn.error - INFO - connection closed
+2025-07-22 11:52:19,025 - uvicorn.error - INFO - 172.21.208.1:57048 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:52:19,027 - uvicorn.error - INFO - connection open
+2025-07-22 11:53:09,031 - uvicorn.error - INFO - connection closed
+2025-07-22 11:54:33,397 - uvicorn.error - INFO - 172.21.208.1:57251 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:54:33,399 - uvicorn.error - INFO - connection open
+2025-07-22 11:55:23,401 - uvicorn.error - INFO - connection closed
+2025-07-22 11:56:47,765 - uvicorn.error - INFO - 172.21.208.1:57444 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:56:47,768 - uvicorn.error - INFO - connection open
+2025-07-22 11:57:37,771 - uvicorn.error - INFO - connection closed
+2025-07-22 11:59:02,132 - uvicorn.error - INFO - 172.21.208.1:57652 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 11:59:02,132 - uvicorn.error - INFO - connection open
+2025-07-22 11:59:52,135 - uvicorn.error - INFO - connection closed
+2025-07-22 12:01:16,496 - uvicorn.error - INFO - 172.21.208.1:57854 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:01:16,498 - uvicorn.error - INFO - connection open
+2025-07-22 12:02:06,500 - uvicorn.error - INFO - connection closed
+2025-07-22 12:02:37,866 - uvicorn.error - INFO - 172.21.208.1:57976 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:02:37,866 - uvicorn.error - INFO - connection open
+2025-07-22 12:03:27,868 - uvicorn.error - INFO - connection closed
+2025-07-22 12:04:52,242 - uvicorn.error - INFO - 172.21.208.1:58191 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:04:52,243 - uvicorn.error - INFO - connection open
+2025-07-22 12:05:42,248 - uvicorn.error - INFO - connection closed
+2025-07-22 12:07:05,892 - uvicorn.error - INFO - 172.21.208.1:58388 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:07:05,893 - uvicorn.error - INFO - connection open
+2025-07-22 12:07:55,896 - uvicorn.error - INFO - connection closed
+2025-07-22 12:09:20,266 - uvicorn.error - INFO - 172.21.208.1:58600 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:09:20,268 - uvicorn.error - INFO - connection open
+2025-07-22 12:10:06,544 - uvicorn.error - INFO - Shutting down
+2025-07-22 12:10:06,546 - uvicorn.error - INFO - connection closed
+2025-07-22 12:10:06,547 - uvicorn.error - INFO - connection closed
+2025-07-22 12:10:06,547 - uvicorn.error - INFO - connection closed
+2025-07-22 12:10:06,645 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 12:10:06,646 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 12:10:06,647 - uvicorn.error - INFO - Finished server process [26620]
+2025-07-22 12:10:08,606 - uvicorn.error - INFO - Started server process [34147]
+2025-07-22 12:10:08,606 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 12:10:08,607 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 12:10:08,610 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 12:10:13,694 - uvicorn.error - INFO - 172.21.208.1:58688 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:10:13,695 - uvicorn.error - INFO - connection open
+2025-07-22 12:10:22,401 - uvicorn.error - INFO - 172.21.208.1:58703 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:10:22,403 - uvicorn.error - INFO - connection open
+2025-07-22 12:11:34,644 - uvicorn.error - INFO - 172.21.208.1:58831 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:11:34,646 - uvicorn.error - INFO - connection open
+2025-07-22 12:12:24,648 - uvicorn.error - INFO - connection closed
+2025-07-22 12:13:49,016 - uvicorn.error - INFO - 172.21.208.1:59036 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:13:49,018 - uvicorn.error - INFO - connection open
+2025-07-22 12:14:39,019 - uvicorn.error - INFO - connection closed
+2025-07-22 12:16:03,389 - uvicorn.error - INFO - 172.21.208.1:59233 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:16:03,391 - uvicorn.error - INFO - connection open
+2025-07-22 12:16:53,394 - uvicorn.error - INFO - connection closed
+2025-07-22 12:18:17,766 - uvicorn.error - INFO - 172.21.208.1:59446 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:18:17,767 - uvicorn.error - INFO - connection open
+2025-07-22 12:19:07,770 - uvicorn.error - INFO - connection closed
+2025-07-22 12:20:36,350 - uvicorn.error - INFO - 172.21.208.1:59681 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:20:36,354 - uvicorn.error - INFO - connection open
+2025-07-22 12:21:26,357 - uvicorn.error - INFO - connection closed
+2025-07-22 12:21:33,682 - uvicorn.error - INFO - 172.21.208.1:59771 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:21:33,683 - uvicorn.error - INFO - connection open
+2025-07-22 12:22:23,684 - uvicorn.error - INFO - connection closed
+2025-07-22 12:22:30,990 - uvicorn.error - INFO - 172.21.208.1:59870 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:22:30,991 - uvicorn.error - INFO - connection open
+2025-07-22 12:23:20,995 - uvicorn.error - INFO - connection closed
+2025-07-22 12:23:28,314 - uvicorn.error - INFO - 172.21.208.1:59964 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:23:28,315 - uvicorn.error - INFO - connection open
+2025-07-22 12:24:18,316 - uvicorn.error - INFO - connection closed
+2025-07-22 12:24:25,621 - uvicorn.error - INFO - 172.21.208.1:60062 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:24:25,622 - uvicorn.error - INFO - connection open
+2025-07-22 12:24:41,620 - uvicorn.error - INFO - Shutting down
+2025-07-22 12:24:41,623 - uvicorn.error - INFO - connection closed
+2025-07-22 12:24:41,625 - uvicorn.error - INFO - connection closed
+2025-07-22 12:24:41,626 - uvicorn.error - INFO - connection closed
+2025-07-22 12:24:41,722 - uvicorn.error - INFO - Waiting for background tasks to complete. (CTRL+C to force quit)
+2025-07-22 12:24:41,925 - uvicorn.error - INFO - Finished server process [34147]
+2025-07-22 12:24:41,936 - uvicorn.error - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+    with self.capture_signals():
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/uvicorn/server.py", line 330, in capture_signals
+    signal.raise_signal(captured_signal)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/asyncio/runners.py", line 157, in _on_sigint
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/routing.py", line 699, in lifespan
+    await receive()
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/uvicorn/lifespan/on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/asyncio/queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2025-07-22 12:24:41,938 - uvicorn.error - ERROR - Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1512, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1505, in uvloop.loop.Loop.run_until_complete
+  File "uvloop/loop.pyx", line 1379, in uvloop.loop.Loop.run_forever
+  File "uvloop/loop.pyx", line 557, in uvloop.loop.Loop._run
+  File "uvloop/loop.pyx", line 476, in uvloop.loop.Loop._on_idle
+  File "uvloop/cbhandles.pyx", line 83, in uvloop.loop.Handle._run
+  File "uvloop/cbhandles.pyx", line 63, in uvloop.loop.Handle._run
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/uvicorn/server.py", line 69, in serve
+    with self.capture_signals():
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/uvicorn/server.py", line 330, in capture_signals
+    signal.raise_signal(captured_signal)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/asyncio/runners.py", line 157, in _on_sigint
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/uvicorn/protocols/websockets/websockets_impl.py", line 244, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/fastapi/applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/applications.py", line 112, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/middleware/errors.py", line 152, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/routing.py", line 714, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/routing.py", line 734, in app
+    await route.handle(scope, receive, send)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/routing.py", line 362, in handle
+    await self.app(scope, receive, send)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/routing.py", line 95, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/starlette/routing.py", line 93, in app
+    await func(session)
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/site-packages/fastapi/routing.py", line 383, in app
+    await dependant.call(**solved_result.values)
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 46, in websocket_endpoint
+    #     await asyncio.sleep(3)  # Wait 3 seconds between messages
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ergeg/miniconda3/envs/torch312/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+2025-07-22 12:24:50,549 - uvicorn.error - INFO - Started server process [37278]
+2025-07-22 12:24:50,550 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 12:24:50,551 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 12:24:50,555 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 12:24:54,510 - uvicorn.error - INFO - 172.21.208.1:60115 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:24:54,512 - uvicorn.error - INFO - connection open
+2025-07-22 12:24:58,391 - uvicorn.error - INFO - 172.21.208.1:60124 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:24:58,392 - uvicorn.error - INFO - connection open
+2025-07-22 12:24:58,412 - uvicorn.error - INFO - 172.21.208.1:60127 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:24:58,414 - uvicorn.error - INFO - connection open
+2025-07-22 12:30:47,216 - uvicorn.error - INFO - connection closed
+2025-07-22 12:31:19,024 - uvicorn.error - INFO - 172.21.208.1:60717 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:31:19,027 - uvicorn.error - INFO - connection open
+2025-07-22 12:33:30,086 - uvicorn.error - INFO - connection closed
+2025-07-22 12:33:36,113 - uvicorn.error - INFO - 172.21.208.1:60927 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:33:36,115 - uvicorn.error - INFO - connection open
+2025-07-22 12:37:58,948 - uvicorn.error - INFO - connection closed
+2025-07-22 12:38:07,596 - uvicorn.error - INFO - 172.21.208.1:61346 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:38:07,598 - uvicorn.error - INFO - connection open
+2025-07-22 12:38:41,176 - uvicorn.error - INFO - 172.21.208.1:61394 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:38:41,178 - uvicorn.error - INFO - connection open
+2025-07-22 12:38:47,323 - uvicorn.error - INFO - connection closed
+2025-07-22 12:39:02,222 - uvicorn.error - INFO - connection closed
+2025-07-22 12:39:03,827 - uvicorn.error - INFO - 172.21.208.1:61424 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:39:03,829 - uvicorn.error - INFO - connection open
+2025-07-22 12:41:57,996 - uvicorn.error - INFO - connection closed
+2025-07-22 12:41:59,561 - uvicorn.error - INFO - 172.21.208.1:61701 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:41:59,562 - uvicorn.error - INFO - connection open
+2025-07-22 12:43:04,770 - uvicorn.error - INFO - connection closed
+2025-07-22 12:43:09,902 - uvicorn.error - INFO - 172.21.208.1:61821 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:43:09,904 - uvicorn.error - INFO - connection open
+2025-07-22 12:44:29,197 - uvicorn.error - INFO - connection closed
+2025-07-22 12:44:35,423 - uvicorn.error - INFO - 172.21.208.1:61961 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:44:35,424 - uvicorn.error - INFO - connection open
+2025-07-22 12:44:58,221 - uvicorn.error - INFO - connection closed
+2025-07-22 12:45:01,422 - uvicorn.error - INFO - 172.21.208.1:62005 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:45:01,423 - uvicorn.error - INFO - connection open
+2025-07-22 12:52:43,941 - uvicorn.error - INFO - connection closed
+2025-07-22 12:52:50,088 - uvicorn.error - INFO - 172.21.208.1:63105 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:52:50,090 - uvicorn.error - INFO - connection open
+2025-07-22 12:54:00,331 - uvicorn.error - INFO - connection closed
+2025-07-22 12:54:06,393 - uvicorn.error - INFO - 172.21.208.1:63236 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:54:06,394 - uvicorn.error - INFO - connection open
+2025-07-22 12:55:05,751 - uvicorn.error - INFO - connection closed
+2025-07-22 12:55:22,774 - uvicorn.error - INFO - 172.21.208.1:63354 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:55:22,777 - uvicorn.error - INFO - connection open
+2025-07-22 12:56:38,133 - uvicorn.error - INFO - Shutting down
+2025-07-22 12:56:38,136 - uvicorn.error - INFO - connection closed
+2025-07-22 12:56:38,137 - uvicorn.error - INFO - connection closed
+2025-07-22 12:56:38,138 - uvicorn.error - INFO - connection closed
+2025-07-22 12:56:38,235 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 12:56:38,236 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 12:56:38,237 - uvicorn.error - INFO - Finished server process [37278]
+2025-07-22 12:56:41,299 - uvicorn.error - INFO - Started server process [43534]
+2025-07-22 12:56:41,300 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 12:56:41,301 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 12:56:41,303 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 12:56:43,242 - uvicorn.error - INFO - 172.21.208.1:63495 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:56:43,245 - uvicorn.error - INFO - connection open
+2025-07-22 12:56:45,959 - uvicorn.error - INFO - 172.21.208.1:63501 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:56:45,961 - uvicorn.error - INFO - connection open
+2025-07-22 12:57:36,044 - uvicorn.error - INFO - Shutting down
+2025-07-22 12:57:36,048 - uvicorn.error - INFO - connection closed
+2025-07-22 12:57:36,049 - uvicorn.error - INFO - connection closed
+2025-07-22 12:57:36,147 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 12:57:36,148 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 12:57:36,149 - uvicorn.error - INFO - Finished server process [43534]
+2025-07-22 12:57:39,451 - uvicorn.error - INFO - Started server process [43800]
+2025-07-22 12:57:39,452 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 12:57:39,452 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 12:57:39,455 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 12:57:41,199 - uvicorn.error - INFO - 172.21.208.1:63582 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:57:41,201 - uvicorn.error - INFO - connection open
+2025-07-22 12:57:41,260 - uvicorn.error - INFO - 172.21.208.1:63584 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 12:57:41,261 - uvicorn.error - INFO - connection open
