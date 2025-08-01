@@ -492,3 +492,670 @@ asyncio.exceptions.CancelledError
 2025-07-22 12:57:41,201 - uvicorn.error - INFO - connection open
 2025-07-22 12:57:41,260 - uvicorn.error - INFO - 172.21.208.1:63584 - "WebSocket /v1/websocket" [accepted]
 2025-07-22 12:57:41,261 - uvicorn.error - INFO - connection open
+2025-07-22 14:01:45,434 - uvicorn.error - INFO - Will watch for changes in these directories: ['/home/ergeg/projects/kkn/sampah-ai']
+2025-07-22 14:01:45,436 - uvicorn.error - INFO - Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2025-07-22 14:01:45,436 - uvicorn.error - INFO - Started reloader process [74047] using WatchFiles
+2025-07-22 14:01:49,675 - uvicorn.error - INFO - Started server process [74115]
+2025-07-22 14:01:49,676 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 14:01:49,677 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 14:02:23,117 - uvicorn.error - INFO - Shutting down
+2025-07-22 14:02:23,219 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 14:02:23,221 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 14:02:23,222 - uvicorn.error - INFO - Finished server process [74115]
+2025-07-22 14:02:23,249 - uvicorn.error - INFO - Stopping reloader process [74047]
+2025-07-22 14:02:29,106 - uvicorn.error - INFO - Started server process [74452]
+2025-07-22 14:02:29,107 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 14:02:29,108 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 14:02:29,111 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 14:06:08,490 - uvicorn.error - INFO - Shutting down
+2025-07-22 14:06:08,593 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 14:06:08,594 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 14:06:08,595 - uvicorn.error - INFO - Finished server process [74452]
+2025-07-22 14:06:17,138 - uvicorn.error - INFO - Started server process [76353]
+2025-07-22 14:06:17,140 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 14:06:17,141 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 14:06:17,142 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 14:06:22,541 - app.api - ERROR - Error in describe_rock: [ultralytics.engine.results.Results object with attributes:
+
+boxes: None
+keypoints: None
+masks: None
+names: {0: 'anorganik', 1: 'organik'}
+obb: None
+orig_img: array([[[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       ...,
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]]], shape=(384, 512, 3), dtype=uint8)
+orig_shape: (384, 512)
+path: 'image0.jpg'
+probs: ultralytics.engine.results.Probs object
+save_dir: None
+speed: {'preprocess': 21.782623000035528, 'inference': 4.873531001067022, 'postprocess': 0.049848998969537206}]
+2025-07-22 14:06:22,541 - app.api - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 38, in classify_image
+    raise NotImplementedError(outputs)
+NotImplementedError: [ultralytics.engine.results.Results object with attributes:
+
+boxes: None
+keypoints: None
+masks: None
+names: {0: 'anorganik', 1: 'organik'}
+obb: None
+orig_img: array([[[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       ...,
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]],
+
+       [[255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255],
+        ...,
+        [255, 255, 255],
+        [255, 255, 255],
+        [255, 255, 255]]], shape=(384, 512, 3), dtype=uint8)
+orig_shape: (384, 512)
+path: 'image0.jpg'
+probs: ultralytics.engine.results.Probs object
+save_dir: None
+speed: {'preprocess': 21.782623000035528, 'inference': 4.873531001067022, 'postprocess': 0.049848998969537206}]
+
+2025-07-22 14:07:54,822 - app.api - ERROR - Error in describe_rock: [ultralytics.engine.results.Results object with attributes:
+
+boxes: None
+keypoints: None
+masks: None
+names: {0: 'anorganik', 1: 'organik'}
+obb: None
+orig_img: array([[[164, 164, 172],
+        [164, 164, 172],
+        [163, 164, 169],
+        ...,
+        [186, 187, 191],
+        [186, 187, 191],
+        [186, 187, 191]],
+
+       [[164, 164, 172],
+        [164, 164, 172],
+        [164, 165, 170],
+        ...,
+        [187, 188, 192],
+        [187, 188, 192],
+        [187, 188, 192]],
+
+       [[164, 164, 172],
+        [164, 164, 172],
+        [164, 165, 170],
+        ...,
+        [188, 189, 193],
+        [188, 189, 193],
+        [188, 189, 193]],
+
+       ...,
+
+       [[167, 168, 170],
+        [167, 168, 170],
+        [167, 168, 170],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]],
+
+       [[167, 168, 170],
+        [167, 168, 170],
+        [166, 167, 169],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]],
+
+       [[166, 167, 169],
+        [166, 167, 169],
+        [166, 167, 169],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]]], shape=(384, 512, 3), dtype=uint8)
+orig_shape: (384, 512)
+path: 'image0.jpg'
+probs: ultralytics.engine.results.Probs object
+save_dir: None
+speed: {'preprocess': 33.41715900023701, 'inference': 55.83023899998807, 'postprocess': 0.14697900041937828}]
+2025-07-22 14:07:54,823 - app.api - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 38, in classify_image
+    raise NotImplementedError(outputs)
+NotImplementedError: [ultralytics.engine.results.Results object with attributes:
+
+boxes: None
+keypoints: None
+masks: None
+names: {0: 'anorganik', 1: 'organik'}
+obb: None
+orig_img: array([[[164, 164, 172],
+        [164, 164, 172],
+        [163, 164, 169],
+        ...,
+        [186, 187, 191],
+        [186, 187, 191],
+        [186, 187, 191]],
+
+       [[164, 164, 172],
+        [164, 164, 172],
+        [164, 165, 170],
+        ...,
+        [187, 188, 192],
+        [187, 188, 192],
+        [187, 188, 192]],
+
+       [[164, 164, 172],
+        [164, 164, 172],
+        [164, 165, 170],
+        ...,
+        [188, 189, 193],
+        [188, 189, 193],
+        [188, 189, 193]],
+
+       ...,
+
+       [[167, 168, 170],
+        [167, 168, 170],
+        [167, 168, 170],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]],
+
+       [[167, 168, 170],
+        [167, 168, 170],
+        [166, 167, 169],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]],
+
+       [[166, 167, 169],
+        [166, 167, 169],
+        [166, 167, 169],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]]], shape=(384, 512, 3), dtype=uint8)
+orig_shape: (384, 512)
+path: 'image0.jpg'
+probs: ultralytics.engine.results.Probs object
+save_dir: None
+speed: {'preprocess': 33.41715900023701, 'inference': 55.83023899998807, 'postprocess': 0.14697900041937828}]
+
+2025-07-22 14:10:16,999 - uvicorn.error - INFO - Shutting down
+2025-07-22 14:10:17,107 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 14:10:17,109 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 14:10:17,110 - uvicorn.error - INFO - Finished server process [76353]
+2025-07-22 14:10:25,310 - uvicorn.error - INFO - Started server process [78463]
+2025-07-22 14:10:25,311 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 14:10:25,311 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 14:10:25,312 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 14:10:36,015 - app.api - ERROR - Error in describe_rock: object of type 'NoneType' has no len()
+2025-07-22 14:10:36,016 - app.api - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 48, in classify_image
+    if not hasattr(outputs[0], 'boxes') or len(outputs[0].boxes) == 0:
+                                           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: object of type 'NoneType' has no len()
+
+2025-07-22 14:10:47,349 - app.api - ERROR - Error in describe_rock: object of type 'NoneType' has no len()
+2025-07-22 14:10:47,349 - app.api - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 48, in classify_image
+    if not hasattr(outputs[0], 'boxes') or len(outputs[0].boxes) == 0:
+                                           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: object of type 'NoneType' has no len()
+
+2025-07-22 14:10:50,376 - app.api - ERROR - Error in describe_rock: object of type 'NoneType' has no len()
+2025-07-22 14:10:50,377 - app.api - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 48, in classify_image
+    if not hasattr(outputs[0], 'boxes') or len(outputs[0].boxes) == 0:
+                                           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: object of type 'NoneType' has no len()
+
+2025-07-22 14:14:04,117 - uvicorn.error - INFO - Shutting down
+2025-07-22 14:14:04,220 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 14:14:04,221 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 14:14:04,222 - uvicorn.error - INFO - Finished server process [78463]
+2025-07-22 14:14:10,931 - uvicorn.error - INFO - Started server process [80377]
+2025-07-22 14:14:10,932 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 14:14:10,934 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 14:14:10,935 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 14:14:19,966 - app.api - ERROR - Error in describe_rock: [ultralytics.engine.results.Results object with attributes:
+
+boxes: None
+keypoints: None
+masks: None
+names: {0: 'anorganik', 1: 'organik'}
+obb: None
+orig_img: array([[[164, 164, 172],
+        [164, 164, 172],
+        [163, 164, 169],
+        ...,
+        [186, 187, 191],
+        [186, 187, 191],
+        [186, 187, 191]],
+
+       [[164, 164, 172],
+        [164, 164, 172],
+        [164, 165, 170],
+        ...,
+        [187, 188, 192],
+        [187, 188, 192],
+        [187, 188, 192]],
+
+       [[164, 164, 172],
+        [164, 164, 172],
+        [164, 165, 170],
+        ...,
+        [188, 189, 193],
+        [188, 189, 193],
+        [188, 189, 193]],
+
+       ...,
+
+       [[167, 168, 170],
+        [167, 168, 170],
+        [167, 168, 170],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]],
+
+       [[167, 168, 170],
+        [167, 168, 170],
+        [166, 167, 169],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]],
+
+       [[166, 167, 169],
+        [166, 167, 169],
+        [166, 167, 169],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]]], shape=(384, 512, 3), dtype=uint8)
+orig_shape: (384, 512)
+path: 'image0.jpg'
+probs: ultralytics.engine.results.Probs object
+save_dir: 'runs/classify/predict'
+speed: {'preprocess': 26.74358300100721, 'inference': 9.501358999841614, 'postprocess': 0.21804300013172906}]
+2025-07-22 14:14:19,966 - app.api - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 38, in classify_image
+    raise ValueError(outputs)
+ValueError: [ultralytics.engine.results.Results object with attributes:
+
+boxes: None
+keypoints: None
+masks: None
+names: {0: 'anorganik', 1: 'organik'}
+obb: None
+orig_img: array([[[164, 164, 172],
+        [164, 164, 172],
+        [163, 164, 169],
+        ...,
+        [186, 187, 191],
+        [186, 187, 191],
+        [186, 187, 191]],
+
+       [[164, 164, 172],
+        [164, 164, 172],
+        [164, 165, 170],
+        ...,
+        [187, 188, 192],
+        [187, 188, 192],
+        [187, 188, 192]],
+
+       [[164, 164, 172],
+        [164, 164, 172],
+        [164, 165, 170],
+        ...,
+        [188, 189, 193],
+        [188, 189, 193],
+        [188, 189, 193]],
+
+       ...,
+
+       [[167, 168, 170],
+        [167, 168, 170],
+        [167, 168, 170],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]],
+
+       [[167, 168, 170],
+        [167, 168, 170],
+        [166, 167, 169],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]],
+
+       [[166, 167, 169],
+        [166, 167, 169],
+        [166, 167, 169],
+        ...,
+        [162, 165, 172],
+        [162, 165, 174],
+        [162, 165, 174]]], shape=(384, 512, 3), dtype=uint8)
+orig_shape: (384, 512)
+path: 'image0.jpg'
+probs: ultralytics.engine.results.Probs object
+save_dir: 'runs/classify/predict'
+speed: {'preprocess': 26.74358300100721, 'inference': 9.501358999841614, 'postprocess': 0.21804300013172906}]
+
+2025-07-22 14:16:26,815 - uvicorn.error - INFO - Shutting down
+2025-07-22 14:16:26,918 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 14:16:26,920 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 14:16:26,921 - uvicorn.error - INFO - Finished server process [80377]
+2025-07-22 14:16:32,161 - uvicorn.error - INFO - Started server process [81462]
+2025-07-22 14:16:32,162 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 14:16:32,163 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 14:16:32,164 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 14:16:37,430 - app.api - ERROR - Error in describe_rock: 'list' object has no attribute 'probs'
+2025-07-22 14:16:37,430 - app.api - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 38, in classify_image
+    raise ValueError(outputs.probs)
+                     ^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'probs'
+
+2025-07-22 14:19:57,477 - uvicorn.error - INFO - Shutting down
+2025-07-22 14:19:57,579 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 14:19:57,580 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 14:19:57,581 - uvicorn.error - INFO - Finished server process [81462]
+2025-07-22 14:20:04,091 - uvicorn.error - INFO - Started server process [83245]
+2025-07-22 14:20:04,092 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 14:20:04,093 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 14:20:04,094 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 14:20:10,878 - app.api - ERROR - Error in describe_rock: ultralytics.engine.results.Probs object with attributes:
+
+data: tensor([0.9742, 0.0258], device='cuda:0')
+orig_shape: None
+shape: torch.Size([2])
+top1: 0
+top1conf: tensor(0.9742, device='cuda:0')
+top5: [0, 1]
+top5conf: tensor([0.9742, 0.0258], device='cuda:0')
+2025-07-22 14:20:10,882 - app.api - ERROR - Traceback (most recent call last):
+  File "/home/ergeg/projects/kkn/sampah-ai/app/api.py", line 38, in classify_image
+    raise ValueError(results[0].probs)
+ValueError: ultralytics.engine.results.Probs object with attributes:
+
+data: tensor([0.9742, 0.0258], device='cuda:0')
+orig_shape: None
+shape: torch.Size([2])
+top1: 0
+top1conf: tensor(0.9742, device='cuda:0')
+top5: [0, 1]
+top5conf: tensor([0.9742, 0.0258], device='cuda:0')
+
+2025-07-22 14:21:55,821 - uvicorn.error - INFO - Shutting down
+2025-07-22 14:21:55,923 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 14:21:55,924 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 14:21:55,924 - uvicorn.error - INFO - Finished server process [83245]
+2025-07-22 15:49:16,254 - uvicorn.error - INFO - Started server process [8108]
+2025-07-22 15:49:16,255 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 15:49:16,256 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 15:49:16,257 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 15:53:48,946 - uvicorn.error - INFO - Shutting down
+2025-07-22 15:53:49,048 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 15:53:49,049 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 15:53:49,049 - uvicorn.error - INFO - Finished server process [8108]
+2025-07-22 15:53:55,340 - uvicorn.error - INFO - Started server process [10766]
+2025-07-22 15:53:55,341 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 15:53:55,342 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 15:53:55,345 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 15:56:29,854 - uvicorn.error - INFO - Shutting down
+2025-07-22 15:56:29,956 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 15:56:29,957 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 15:56:29,957 - uvicorn.error - INFO - Finished server process [10766]
+2025-07-22 16:03:04,680 - uvicorn.error - INFO - Started server process [16674]
+2025-07-22 16:03:04,681 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 16:03:04,682 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 16:03:04,683 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 16:03:33,760 - uvicorn.error - INFO - 172.21.208.1:56516 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:03:33,762 - uvicorn.error - INFO - connection open
+2025-07-22 16:04:38,758 - uvicorn.error - INFO - connection closed
+2025-07-22 16:04:54,993 - uvicorn.error - INFO - 172.21.208.1:56871 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:04:54,995 - uvicorn.error - INFO - connection open
+2025-07-22 16:05:55,103 - uvicorn.error - INFO - 172.21.208.1:56993 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:05:55,104 - uvicorn.error - INFO - connection open
+2025-07-22 16:06:48,951 - uvicorn.error - INFO - connection closed
+2025-07-22 16:06:58,308 - uvicorn.error - INFO - 172.21.208.1:57103 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:06:58,308 - uvicorn.error - INFO - connection open
+2025-07-22 16:07:21,081 - uvicorn.error - INFO - connection closed
+2025-07-22 16:07:30,854 - uvicorn.error - INFO - 172.21.208.1:57154 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:07:30,856 - uvicorn.error - INFO - connection open
+2025-07-22 16:07:32,311 - uvicorn.error - INFO - connection closed
+2025-07-22 16:07:32,535 - uvicorn.error - INFO - 172.21.208.1:57161 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:07:32,537 - uvicorn.error - INFO - connection open
+2025-07-22 16:07:36,590 - uvicorn.error - INFO - connection closed
+2025-07-22 16:07:44,547 - uvicorn.error - INFO - 172.21.208.1:57184 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:07:44,549 - uvicorn.error - INFO - connection open
+2025-07-22 16:08:19,673 - uvicorn.error - INFO - connection closed
+2025-07-22 16:08:24,415 - uvicorn.error - INFO - 172.21.208.1:57249 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:08:24,417 - uvicorn.error - INFO - connection open
+2025-07-22 16:08:34,016 - uvicorn.error - INFO - connection closed
+2025-07-22 16:08:34,095 - uvicorn.error - INFO - 172.21.208.1:57265 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:08:34,096 - uvicorn.error - INFO - connection open
+2025-07-22 16:08:39,355 - uvicorn.error - INFO - connection closed
+2025-07-22 16:08:39,437 - uvicorn.error - INFO - 172.21.208.1:57274 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:08:39,438 - uvicorn.error - INFO - connection open
+2025-07-22 16:08:42,701 - uvicorn.error - INFO - connection closed
+2025-07-22 16:08:42,758 - uvicorn.error - INFO - 172.21.208.1:57282 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:08:42,759 - uvicorn.error - INFO - connection open
+2025-07-22 16:08:44,892 - uvicorn.error - INFO - connection closed
+2025-07-22 16:08:44,938 - uvicorn.error - INFO - 172.21.208.1:57287 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:08:44,939 - uvicorn.error - INFO - connection open
+2025-07-22 16:10:00,346 - uvicorn.error - INFO - 172.21.208.1:57415 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:10:00,347 - uvicorn.error - INFO - connection open
+2025-07-22 16:10:34,323 - uvicorn.error - INFO - 172.21.208.1:57473 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:10:34,324 - uvicorn.error - INFO - connection open
+2025-07-22 16:10:53,019 - uvicorn.error - INFO - connection closed
+2025-07-22 16:10:53,054 - uvicorn.error - INFO - 172.21.208.1:57509 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:10:53,054 - uvicorn.error - INFO - connection open
+2025-07-22 16:11:29,577 - uvicorn.error - INFO - connection closed
+2025-07-22 16:11:29,588 - uvicorn.error - WARNING - Invalid HTTP request received.
+2025-07-22 16:11:29,590 - uvicorn.error - WARNING - Invalid HTTP request received.
+2025-07-22 16:11:29,667 - uvicorn.error - WARNING - Invalid HTTP request received.
+2025-07-22 16:11:29,669 - uvicorn.error - WARNING - Invalid HTTP request received.
+2025-07-22 16:11:35,857 - uvicorn.error - INFO - connection closed
+2025-07-22 16:15:56,942 - uvicorn.error - INFO - 172.21.208.1:58007 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:15:56,944 - uvicorn.error - INFO - connection open
+2025-07-22 16:16:25,220 - uvicorn.error - INFO - connection closed
+2025-07-22 16:16:25,296 - uvicorn.error - INFO - 172.21.208.1:58063 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:16:25,297 - uvicorn.error - INFO - connection open
+2025-07-22 16:16:42,917 - uvicorn.error - INFO - connection closed
+2025-07-22 16:16:46,726 - uvicorn.error - INFO - Shutting down
+2025-07-22 16:16:46,727 - uvicorn.error - INFO - connection closed
+2025-07-22 16:16:46,728 - uvicorn.error - INFO - connection closed
+2025-07-22 16:16:46,828 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 16:16:46,829 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 16:16:46,829 - uvicorn.error - INFO - Finished server process [16674]
+2025-07-22 16:17:53,065 - uvicorn.error - INFO - Started server process [20449]
+2025-07-22 16:17:53,066 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 16:17:53,066 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 16:17:53,067 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 16:17:53,213 - uvicorn.error - INFO - 172.21.208.1:58248 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:17:53,215 - uvicorn.error - INFO - connection open
+2025-07-22 16:17:54,458 - uvicorn.error - INFO - 172.21.208.1:58255 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:17:54,460 - uvicorn.error - INFO - connection open
+2025-07-22 16:18:02,450 - uvicorn.error - INFO - connection closed
+2025-07-22 16:18:02,608 - uvicorn.error - INFO - 172.21.208.1:58275 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:18:02,609 - uvicorn.error - INFO - connection open
+2025-07-22 16:18:17,544 - uvicorn.error - WARNING - Invalid HTTP request received.
+2025-07-22 16:18:17,549 - uvicorn.error - INFO - connection closed
+2025-07-22 16:18:17,594 - uvicorn.error - WARNING - Invalid HTTP request received.
+2025-07-22 16:18:33,565 - uvicorn.error - WARNING - Invalid HTTP request received.
+2025-07-22 16:18:33,592 - uvicorn.error - WARNING - Invalid HTTP request received.
+2025-07-22 16:18:42,080 - uvicorn.error - INFO - 172.21.208.1:58350 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:18:42,082 - uvicorn.error - INFO - connection open
+2025-07-22 16:19:11,567 - uvicorn.error - INFO - Shutting down
+2025-07-22 16:19:11,568 - uvicorn.error - INFO - connection closed
+2025-07-22 16:19:11,568 - uvicorn.error - INFO - connection closed
+2025-07-22 16:19:11,667 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 16:19:11,668 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 16:19:11,669 - uvicorn.error - INFO - Finished server process [20449]
+2025-07-22 16:24:46,414 - uvicorn.error - INFO - Started server process [22291]
+2025-07-22 16:24:46,415 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-22 16:24:46,416 - uvicorn.error - INFO - Application startup complete.
+2025-07-22 16:24:46,417 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-22 16:27:31,619 - uvicorn.error - INFO - 172.21.208.1:60471 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:27:31,621 - uvicorn.error - INFO - connection open
+2025-07-22 16:28:05,335 - uvicorn.error - INFO - 172.21.208.1:60555 - "WebSocket /v1/websocket" [accepted]
+2025-07-22 16:28:05,338 - uvicorn.error - INFO - connection open
+2025-07-22 16:32:15,456 - uvicorn.error - INFO - connection closed
+2025-07-22 16:32:15,884 - uvicorn.error - INFO - connection closed
+2025-07-22 16:32:18,331 - uvicorn.error - INFO - Shutting down
+2025-07-22 16:32:18,433 - uvicorn.error - INFO - Waiting for application shutdown.
+2025-07-22 16:32:18,435 - uvicorn.error - INFO - Application shutdown complete.
+2025-07-22 16:32:18,436 - uvicorn.error - INFO - Finished server process [22291]
+2025-07-23 17:50:37,181 - uvicorn.error - INFO - Started server process [4928]
+2025-07-23 17:50:37,184 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-23 17:50:37,185 - uvicorn.error - INFO - Application startup complete.
+2025-07-23 17:50:37,187 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-23 17:50:40,792 - uvicorn.error - INFO - 172.21.208.1:55201 - "WebSocket /v1/websocket" [accepted]
+2025-07-23 17:50:40,794 - uvicorn.error - INFO - connection open
+2025-07-23 17:51:01,984 - uvicorn.error - INFO - connection closed
+2025-07-23 17:51:04,591 - uvicorn.error - INFO - 172.21.208.1:55246 - "WebSocket /v1/websocket" [accepted]
+2025-07-23 17:51:04,592 - uvicorn.error - INFO - connection open
+2025-07-23 17:55:38,151 - uvicorn.error - INFO - 172.21.208.1:55883 - "WebSocket /v1/websocket" [accepted]
+2025-07-23 17:55:38,152 - uvicorn.error - INFO - connection open
+2025-07-23 17:55:42,887 - uvicorn.error - INFO - connection closed
+2025-07-23 17:56:23,582 - uvicorn.error - INFO - 172.21.208.1:55981 - "WebSocket /v1/websocket" [accepted]
+2025-07-23 17:56:23,584 - uvicorn.error - INFO - connection open
+2025-07-23 18:00:16,250 - uvicorn.error - INFO - 172.21.208.1:56508 - "WebSocket /v1/websocket" [accepted]
+2025-07-23 18:00:16,254 - uvicorn.error - INFO - connection open
+2025-07-23 18:11:56,858 - uvicorn.error - INFO - 172.21.208.1:58106 - "WebSocket /v1/websocket" [accepted]
+2025-07-23 18:11:56,863 - uvicorn.error - INFO - connection open
+2025-07-23 18:12:03,109 - uvicorn.error - INFO - connection closed
+2025-07-23 18:13:45,701 - uvicorn.error - INFO - connection closed
+2025-07-24 17:32:05,887 - uvicorn.error - INFO - Started server process [3402]
+2025-07-24 17:32:05,893 - uvicorn.error - INFO - Waiting for application startup.
+2025-07-24 17:32:05,897 - uvicorn.error - INFO - Application startup complete.
+2025-07-24 17:32:05,902 - uvicorn.error - INFO - Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2025-07-24 17:32:35,294 - uvicorn.error - INFO - 172.21.208.1:56407 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:32:35,296 - uvicorn.error - INFO - connection open
+2025-07-24 17:35:31,709 - uvicorn.error - INFO - 172.21.208.1:56865 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:35:31,711 - uvicorn.error - INFO - connection open
+2025-07-24 17:37:09,986 - uvicorn.error - INFO - 172.21.208.1:57098 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:37:09,988 - uvicorn.error - INFO - connection open
+2025-07-24 17:37:34,859 - uvicorn.error - INFO - connection closed
+2025-07-24 17:37:37,766 - uvicorn.error - INFO - 172.21.208.1:57151 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:37:37,769 - uvicorn.error - INFO - connection open
+2025-07-24 17:38:00,124 - uvicorn.error - INFO - connection closed
+2025-07-24 17:38:02,149 - uvicorn.error - INFO - 172.21.208.1:57197 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:38:02,151 - uvicorn.error - INFO - connection open
+2025-07-24 17:38:12,346 - uvicorn.error - INFO - connection closed
+2025-07-24 17:38:16,930 - uvicorn.error - INFO - 172.21.208.1:57228 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:38:16,932 - uvicorn.error - INFO - connection open
+2025-07-24 17:38:43,392 - uvicorn.error - INFO - connection closed
+2025-07-24 17:38:46,758 - uvicorn.error - INFO - 172.21.208.1:57282 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:38:46,759 - uvicorn.error - INFO - connection open
+2025-07-24 17:38:58,433 - uvicorn.error - INFO - connection closed
+2025-07-24 17:38:58,920 - uvicorn.error - INFO - 172.21.208.1:57303 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:38:58,921 - uvicorn.error - INFO - connection open
+2025-07-24 17:39:31,852 - uvicorn.error - INFO - 172.21.208.1:57377 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:39:31,854 - uvicorn.error - INFO - connection open
+2025-07-24 17:39:38,971 - uvicorn.error - INFO - connection closed
+2025-07-24 17:39:48,975 - uvicorn.error - INFO - 172.21.208.1:57409 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:39:48,978 - uvicorn.error - INFO - connection open
+2025-07-24 17:39:49,166 - uvicorn.error - INFO - connection closed
+2025-07-24 17:39:57,885 - uvicorn.error - INFO - 172.21.208.1:57427 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:39:57,889 - uvicorn.error - INFO - connection open
+2025-07-24 17:40:01,448 - uvicorn.error - INFO - connection closed
+2025-07-24 17:40:10,929 - uvicorn.error - INFO - 172.21.208.1:57452 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:40:10,931 - uvicorn.error - INFO - connection open
+2025-07-24 17:40:18,778 - uvicorn.error - INFO - connection closed
+2025-07-24 17:44:18,940 - uvicorn.error - INFO - connection closed
+2025-07-24 17:44:21,167 - uvicorn.error - INFO - 172.21.208.1:57952 - "WebSocket /v1/websocket" [accepted]
+2025-07-24 17:44:21,169 - uvicorn.error - INFO - connection open
+2025-07-24 17:45:32,867 - app.websocket_manager - ERROR - Error broadcasting message: 
+2025-07-24 17:45:32,868 - uvicorn.error - INFO - connection closed
+2025-07-24 17:50:25,766 - uvicorn.error - INFO - connection closed

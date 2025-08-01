@@ -1,14 +1,60 @@
-from fastapi import APIRouter, WebSocket, WebSocketDisconnect
+import traceback
+from fastapi import APIRouter, UploadFile, WebSocket, WebSocketDisconnect
+from fastapi.responses import HTMLResponse
 import json
+import numpy as np
 import asyncio
 from typing import Dict, Any
 import logging
+from PIL import Image
 
+from ultralytics import YOLO
+
+from app.config import ENV
 from app.websocket_manager import websocket_manager, WebSocketResponse
 
 logger = logging.getLogger(__name__)
+model = YOLO(ENV.AI_MODEL_WEIGHT_PATH)
 
 API_ROUTER = APIRouter()
+
+@API_ROUTER.post("/classify")
+async def classify_image(file: UploadFile):
+    if file.content_type and not file.content_type.startswith('image/'):
+        return {
+            "isError": True,
+            "message": "Invalid file type. Only image files are allowed."
+        }
+    
+    try:
+        image = np.array(Image.open(file.file))
+        if image is None:
+            return {
+                "isError": True,
+                "message": "Failed to read image data."
+            }
+
+        results = model(image)
+        label = (results[0].probs.top1 + 2) % 3
+
+        # Broadcast the label to web socket
+        response = WebSocketResponse(data=label, isError=0, message="Image classified successfully")
+        await websocket_manager.broadcast(response)
+        return {
+            "isError": False,
+            "message": "Image classified successfully. ",
+            "label": label
+        }
+        
+    except Exception as e:
+        logger.error(f"Error in describe_rock: {e}")
+        logger.error(traceback.format_exc())
+        return {
+            "isError": True,
+            "message": "Internal Server Error"
+        }
+        
+    
 
 @API_ROUTER.websocket("/websocket")
 async def websocket_endpoint(websocket: WebSocket):
